@@ -58,22 +58,22 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |it is supposed to add product  |it did add the product |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | it is supposed to add product  |it did add the product  |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | it is supposed to add product  |it did add the product  |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | it is supposed to add product  |it did add the product  |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | it is supposed to add product  |it did add the product  |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |i have written code that eliminates the need to check for duplicates  | no duplicates |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | it is supposed to come up with a error message saying to add a name of the product  |it does not do this and add the product anyways |
+| 08 | Remove Product | id = 113| Product removed | it is supposed to remove the selected product|it remove the product that is wanted |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |it is supposed to display message saying that there is a error as the product is not in the stock |it produces a message saying this product is not in stock  |
+| 10 | Print All Products | Print Chosen | 4 products listed |it is supposed to print all products  |it print out all the product |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |i do not have a deliver method  |it wont work since I do not have a method for this |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  |it wont work since I do bot have a method for this |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | its supposed to sell 2 of the product 112 |it does sell 2 of the product 112 |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | its supposed to sell 10 of the product 112 | it does sell 10 of the product 112|   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |it is supposed to come up with an error message because the number is negative  | it displays a error message letting you know that you can add negtive stock |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed |i do not have a search method |it wont work since I do not have a method for this |
+| 17 | Low Stock | amount = 2 | 3 Products Listed |i do not have a low stock method  |it wont work since I do not have a method for this |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
