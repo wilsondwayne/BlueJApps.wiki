@@ -81,4 +81,4 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+* This stock app needs a database.
