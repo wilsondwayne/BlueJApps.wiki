@@ -50,8 +50,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must replace this UML diagram with their own class diagram!*
 
-C:\Users\DWAYNE\Documents\repos\BlueJApps\PP16\APP05.vpp## Testing
-
+images/APP05 Classes.jpg
 ### Black Box Testing (10 marks)
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
