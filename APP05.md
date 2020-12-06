@@ -79,4 +79,9 @@ images/APP05 Classes.jpg
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
-* This stock app needs a database.
+* No load from file 
+* No save to file
+* There is no price of the products 
+* There is no description 
+* There are no image of the products 
+* there are also no reviews 
